@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js"></script>
+    <style>
+     .pen{
+        display:inline-block;
+        width:50px;
+        height:50px;
+        border:1px solid black
+     }
+     #art{
+        display:table;
+        border:5px solid black;
+        border-spacing: 1px;
+        background-color: black;
+
+     }
+     .row{
+        display:table-row
+     }
+     .pixel{
+        display:table-cell;
+        background-color: white;
+        width:50px;
+        height:50px;
+        border:1px solid black
+        
+     }
+    </style>
+</head>
+<body>
+    <div class="pen" style="background-color: white;" onclick="setpencolor('white')"></div>
+    <div class="pen" style="background-color: red;" onclick="setpencolor('red')"></div>
+    <div class="pen" style="background-color: blue;" onclick="setpencolor('blue')"></div>
+    <div class="pen" style="background-color: green;" onclick="setpencolor('green')"></div>
+    <div class="pen" style="background-color: black;" onclick="setpencolor('black')"></div>
+    <div id="art">
+     <div class="row">
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+     </div>
+     <div class="row">
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+     </div>
+     <div class="row">
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+     </div>
+     <div class="row">
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+     </div>
+     <div class="row">
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+     </div>
+     <div class="row">
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+     </div>
+     <div class="row">
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+     </div>
+     <div class="row">
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+        <div class="pixel" onclick="setcolor(this)"></div>
+     </div>
+     </div>
+</body>
+</html>
